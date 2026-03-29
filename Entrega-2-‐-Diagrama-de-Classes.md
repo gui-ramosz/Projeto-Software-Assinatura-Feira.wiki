@@ -2,7 +2,7 @@
 
 **Link do Vídeo Explicativo da Parte 2:**
 
-**Link do Diagrama de Classes para consulta:** https://drive.google.com/file/d/1DRvDEucb6zTC-FRFn_dOqyjwjfKgW9-a/view?usp=sharing
+**Link do Diagrama de Classes para consulta:** *https://drive.google.com/file/d/1DRvDEucb6zTC-FRFn_dOqyjwjfKgW9-a/view?usp=sharing*
 
 
 ## 1. Visão Geral da Arquitetura
