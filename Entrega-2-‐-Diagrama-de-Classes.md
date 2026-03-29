@@ -1,6 +1,6 @@
 # Entrega 2: Modelagem Estrutural e Diagrama de Classes
 
-**Link do Vídeo de explicação da parte 2
+**Link do Vídeo Explicativo da Parte 2:**
 
 
 ## 1. Visão Geral da Arquitetura
