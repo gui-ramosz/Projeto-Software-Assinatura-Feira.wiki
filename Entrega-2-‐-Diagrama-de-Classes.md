@@ -2,6 +2,8 @@
 
 **Link do Vídeo Explicativo da Parte 2:**
 
+**Link do Diagrama de Classes para consulta:** https://drive.google.com/file/d/1DRvDEucb6zTC-FRFn_dOqyjwjfKgW9-a/view?usp=sharing
+
 
 ## 1. Visão Geral da Arquitetura
 Para o desenvolvimento do sistema, optamos por dividir a modelagem do domínio em dois módulos principais. Essa divisão garante um baixo acoplamento e facilitaria a manutenção de um código:
