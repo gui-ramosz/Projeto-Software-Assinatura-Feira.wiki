@@ -1,6 +1,6 @@
 # Entrega 2: Modelagem Estrutural e Diagrama de Classes
 
-**Link do Vídeo Explicativo da Parte 2:**
+**Link do Vídeo Explicativo da Parte 2:** *https://drive.google.com/file/d/1sQfG9rksPz_h9eT7xQyjvjn-mMfgeDD8/view?usp=sharing*
 
 **Link do Diagrama de Classes para consulta:** *https://drive.google.com/file/d/1DRvDEucb6zTC-FRFn_dOqyjwjfKgW9-a/view?usp=sharing*
 
