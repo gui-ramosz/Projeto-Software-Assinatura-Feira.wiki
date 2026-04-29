@@ -2,6 +2,8 @@
 
 Nesta etapa, o foco foi detalhar o comportamento dinâmico do sistema através de Diagramas de Sequência e evoluir o modelo estrutural para um **Diagrama de Classes de Projeto**, incluindo métodos, parâmetros e tipos de retorno.
 
+**Link do vídeo explicativo:** *https://drive.google.com/file/d/1cAIAOL0G9fxUO4fykdk5BweWLQyFhigg/view?usp=sharing*
+
 ---
 
 ## 1. Cenário: Realizar Cadastro e Efetivar Assinatura
