@@ -8,7 +8,8 @@ Nesta etapa, o foco foi detalhar o comportamento dinâmico do sistema através d
 Este fluxo descreve a entrada de um novo cliente no sistema, a validação de segurança via SMS e a escolha de um plano de assinatura.
 
 ### 1.1 Protótipo de Referência
-*(⚠️ Inserir aqui o print das telas de Cadastro e Seleção de Plano do seu Figma)*
+<img src="https://github.com/user-attachments/assets/43a3bafc-7cd8-4217-8f4b-46152d9e4edc" width="800" alt="TelaValidação">
+<img src="https://github.com/user-attachments/assets/2b4f6b22-6577-4c63-bb90-14a0bc80dff4" width="800" alt="TelaPlanos">
 
 ### 1.2 Diagrama de Sequência
 
@@ -20,7 +21,9 @@ Este fluxo descreve a entrada de um novo cliente no sistema, a validação de se
 Este fluxo descreve a rotina semanal do assinante ao navegar pelo catálogo, montar a sua cesta de hortifrúti e realizar o pagamento.
 
 ### 2.1 Protótipo de Referência
-*(⚠️ Inserir aqui o print das telas de Catálogo e Carrinho/Pagamento do seu Figma)*
+<img src="https://github.com/user-attachments/assets/675df182-784b-47d7-82a2-eca9732122a9" width="800" alt="TelaFrutas">
+<img src="https://github.com/user-attachments/assets/33aa82da-2660-4397-8c42-ba01e522d1bd" width="800" alt="TelaResumo Endereço">
+<img src="https://github.com/user-attachments/assets/cbc014d1-2847-442f-890b-216b00cd0280" width="800" alt="TelaPagamento">
 
 ### 2.2 Diagrama de Sequência
 <img width="100%" alt="Diagrama de Sequencia 2" src="https://github.com/user-attachments/assets/04090a3e-1b79-4161-ba81-cd35c3ee7a99" />
