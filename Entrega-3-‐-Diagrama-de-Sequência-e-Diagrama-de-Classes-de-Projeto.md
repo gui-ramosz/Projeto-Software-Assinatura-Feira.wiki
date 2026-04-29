@@ -12,6 +12,7 @@ Este fluxo descreve a entrada de um novo cliente no sistema, a validação de se
 <img src="https://github.com/user-attachments/assets/2b4f6b22-6577-4c63-bb90-14a0bc80dff4" width="800" alt="TelaPlanos">
 
 ### 1.2 Diagrama de Sequência
+<img width="100%" alt="Diagrama de Sequência 1" src="https://github.com/user-attachments/assets/e35d1e53-469a-4249-b388-43fc21bb7e5c" />
 
 > **Descrição:** O diagrama detalha a troca de mensagens entre o Ator (Cliente), as interfaces de cadastro e as classes de negócio `VerificacaoSMS`, `Assinante` e `Assinatura`.
 
