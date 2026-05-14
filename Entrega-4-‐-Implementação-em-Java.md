@@ -1,3 +1,3 @@
-**Link do vídeo:** *(coloque seu link aqui)*
+**Link do vídeo:** *https://drive.google.com/file/d/17f4c1IGgREZLRVo3yQfcU5mgvMco7vlK/view?usp=sharing*
 
 Neste vídeo, demonstramos o sistema em funcionamento e explicamos todo o fluxo do código. O código-fonte completo encontra-se disponível no repositório e foi desenvolvido seguindo rigorosamente a lógica dos diagramas produzidos durante o planejamento, que também estão disponíveis para consulta neste repositório, especificamente nas entregas 1, 2 e 3.
